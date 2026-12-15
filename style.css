@@ -44,3 +44,20 @@
 .distinction {
 	font-style: italic;
 }
+
+@media (max-width: 575.98px) {
+	.section ul {
+		list-style: none;
+		padding-left: 1em;
+	}
+
+	.section ul > li {
+		position: relative;
+	}
+
+	.section ul > li::before {
+		content: "\2022";
+		position: absolute;
+		left: -1em;
+	}
+}
